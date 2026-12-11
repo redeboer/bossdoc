@@ -41,9 +41,9 @@ sudo bash InstallCernRoot.sh
 
 For more information, see the official pages:
 
-- [Installing the right prerequisite packages](https://root.cern/install/dependencies)
+- [Installing the right prerequisite packages](https://root.cern/getroot/dependencies/)
 - [Downloading ROOT](https://root.cern.ch/downloading-root)
-- [Building ROOT](https://root.cern/install/build_from_source)
+- [Building ROOT](https://root.cern/getroot/build_from_source/)
 
 :::{.callout-warning}
 You will download around **1 GB** of source code.
@@ -176,7 +176,7 @@ export -f rtcompilerun
 export -f rtdebugcompile
 ```
 
-Note the flags added through `root-config`: there are includes (preceded by option `-I`) and linked libraries (following that option, and preceding output option `-o`). Note also that flags have been added for `RooFit`. For more information about ROOT flags, see [this page](https://root.cern/install/build_from_source/#all-build-options).
+Note the flags added through `root-config`: there are includes (preceded by option `-I`) and linked libraries (following that option, and preceding output option `-o`). Note also that flags have been added for `RooFit`. For more information about ROOT flags, see [this page](https://root.cern/getroot/build_from_source/#all-build-options).
 
 Here, we give three examples of commands, one for compiling only (`rtcompile`), one for compiling and executing if successful (`rtcompilerun`), and one for compiling with `fsanitize` activated ([rtdebugcompile](https://gcc.gnu.org/onlinedocs/gcc/Instrumentation-Options.html)). The latter is useful if you want to look for memory leaks etc --- only use if you are interested in this, because it will decrease run-time. In addition, there are many issues in root (like `TString`) that are identified by `fsanitize`.
 
@@ -186,4 +186,4 @@ Although it is highly recommended to on a Linux OS such as Ubuntu or CentOS, the
 
 Since Windows&nbsp;10, there exists an easy solution: [Windows Subsystem for Linux](https://docs.microsoft.com/en-us/windows/wsl/install) (WSL). In the newest versions can be easily installed from the Windows Store (search for "Ubuntu"). After installing, search for "Ubuntu" in the start menu. This is a bash terminal that has full access to your windows system, but entirely through bash commands.
 
-As such, you have access to convenient commands like `apt install`, `vi`, and `g++`. Best of all is that you can use this to [install ROOT](https://root.cern/install/dependencies). If you are having trouble installing ROOT through bash, have a look [at this script](https://github.com/redeboer/NIKHEFProject2018/blob/master/docs/Install%20CERN%20ROOT6.sh) (ROOT6).
+As such, you have access to convenient commands like `apt install`, `vi`, and `g++`. Best of all is that you can use this to [install ROOT](https://root.cern/getroot/dependencies/). If you are having trouble installing ROOT through bash, have a look [at this script](https://github.com/redeboer/NIKHEFProject2018/blob/master/docs/Install%20CERN%20ROOT6.sh) (ROOT6).
