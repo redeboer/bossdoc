@@ -1,0 +1,4 @@
+/* The dark theme gives inline code a near-white background in some places, such as headings and code annotation tooltips */
+.quarto-dark :not(pre) > code {
+  background-color: rgba(255, 255, 255, 0.1);
+}
