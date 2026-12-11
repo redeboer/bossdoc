@@ -23,15 +23,7 @@ It is expected that all institutes which are part of the BESIII collaboration co
 
 ### Shift booking
 
-The enrollment for a shift is done via the [BESIII shift booking system](https://docbes3.ihep.ac.cn/~alexey/bes3shift) (IHEP SSO account required to log in). To get an SSO account, register for a unified IHEP authentication account at <https://login.ihep.ac.cn/>.
-
-Please be sure to select _BES3 group_ to get the authorization to access the remote shift web page. To check if the registration and the assignment to the BESIII group was successful, sign in to your SSO account. Then go to "Profile" → "Group information". The field "Collaboration" should contain BES3 with the "Status" _accept_ and an expiration date that has not yet passed, as shown in @fig-ihep-group-information.
-
-:::{#fig-ihep-group-information}
-![](images/remote-shift/ihep-group-information.png)
-
-Example of the IHEP SSO group information with a valid BESIII membership.
-:::
+The enrollment for a shift is done via the [BESIII shift booking system](https://docbes3.ihep.ac.cn/~alexey/bes3shift) (IHEP SSO account required to log in). See [Registration](../tutorials/getting-started/registration.qmd) for how to get an SSO account. Make sure that your account is linked to a valid BESIII membership, otherwise you cannot access the remote shift web page.
 
 When accessing the shift booking system, two different views are offered.
 

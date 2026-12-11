@@ -60,6 +60,7 @@ website:
         - section: Getting started
           file: tutorials/getting-started/index.qmd
           contents:
+            - tutorials/getting-started/registration.qmd
             - tutorials/getting-started/server.qmd
             - tutorials/getting-started/data-quota.qmd
             - tutorials/getting-started/intro.qmd

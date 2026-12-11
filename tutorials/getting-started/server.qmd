@@ -2,7 +2,7 @@
 title: The IHEP server (`lxlogin`)
 ---
 
-Within BESIII, most analysis tasks are run on a server that is hosted by {{< glossary "IHEP" >}}. The server is also where you will use BOSS. You will need to [apply for an IHEP computing account](https://docbes3.ihep.ac.cn/~offlinesoftware/index.php/Lxslc_account_application) to be able to log in.
+Within BESIII, most analysis tasks are run on a server that is hosted by {{< glossary "IHEP" >}}. The server is also where you will use BOSS. You need an IHEP computing account to log in, see [Registration](registration.qmd).
 
 ## Accessing the server
 
@@ -12,11 +12,7 @@ The IHEP server runs on [AlmaLinux9](https://almalinux.org/). The server can be 
 ssh -Y USERNAME@lxlogin.ihep.ac.cn
 ```
 
-where `USERNAME` is your IHEP computing cluster account. The option `-Y` is optional and ensures _X11 forwarding_, allowing you to open graphical applications from the server.
-
-:::{.callout-warning}
-The computing cluster account is different from your IHEP account name. It can be found by logging in to [login.ihep.ac.cn](https://login.ihep.ac.cn) and clicking on your name. The account name is listed under "IHEP computing cluster account".
-:::
+where `USERNAME` is your IHEP computing cluster account, which is [not the same](registration.qmd#ihep-computing-account) as your SSO account name. The option `-Y` is optional and ensures _X11 forwarding_, allowing you to open graphical applications from the server.
 
 To simplify the login process, you can first create the `~/.ssh/cm/` directory via
 
