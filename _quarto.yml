@@ -4,6 +4,7 @@ comments:
     theme: clean
 csl: ieee.csl
 draft-mode: visible
+css: styles.css
 format:
   html:
     code-copy: true
