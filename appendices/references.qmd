@@ -31,7 +31,7 @@ The below list is not (yet) exhaustive
   - [Offline Software Group website](https://docbes3.ihep.ac.cn/~offlinesoftware/index.php/Main_Page) This is the official and most elaborate source on BOSS currently available. It can be somewhat outdated and concise, but it does provide some overview of the packages and functionality that BOSS offers.
   - [HyperNews Software Updates](https://hnbes3.ihep.ac.cn//HyperNews/get/software.html) [login required]
   - [BESIII TWiki](http://twiki.ihep.ac.cn/twiki/view/BES/BOSS/WebHome) (seems outdated)
-  - [BES environment installation](https://www.phys.hawaii.edu/~besdata/paper/BESinstall.pdf) (unofficial paper)
+  - [BES environment installation](https://web.archive.org/web/20231107032924/https://www.phys.hawaii.edu/~besdata/paper/BESinstall.pdf) (unofficial paper)
 - **On CMT:**
   - [Official website](https://cmtsite.org)
   - [LHCb on CMT](https://lhcb-comp.web.cern.ch/lhcb-comp/support/CMT/cmt.htm)
