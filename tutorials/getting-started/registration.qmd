@@ -1,0 +1,37 @@
+---
+title: Registration
+---
+
+BESIII is hosted by {{< glossary "IHEP" >}}, the Institute of High Energy Physics of the Chinese Academy of Sciences in Beijing. IHEP also runs the computing services that you use for BESIII work. To get access, you need three separate registrations, and they have to happen in the order below, because each step depends on the previous one.
+
+## 1. BESIII member database
+
+The BESIII collaboration keeps a [member database](https://docbes3.ihep.ac.cn/bes3shift_db/bes3member/member.php) that lists all members and the institutes they belong to. You cannot register yourself: ask the group leader of your institute to add you. The group leader registers you with an email address, usually your university email address. Ask which address they used, because you need the same address in the next step.
+
+## 2. IHEP SSO account
+
+The IHEP SSO (Single Sign-On) account gives access to most IHEP web services, such as [code.ihep.ac.cn](https://code.ihep.ac.cn), the BESIII shift booking system, and the IHEP VPN. Register for one at [login.ihep.ac.cn/regist.jsp](https://login.ihep.ac.cn/regist.jsp). <!-- cspell:ignore regist -->
+
+:::{.callout-important}
+Register with the **same email address** with which your group leader [registered you in the BESIII member database](#besiii-member-database). This links your SSO account to your BESIII membership, so that BESIII services such as [Indico](https://indico.ihep.ac.cn), [HyperNews](https://hnbes3.ihep.ac.cn/HyperNews/cindex), and the [document server](https://docbes3.ihep.ac.cn/cgi-bin/DocDB/DocumentDatabase) recognize you. For the same reason, it is best to wait until you are in the member database before you register. <!-- cspell:ignore Indico -->
+:::
+
+During registration, select the _BES3 group_. To check that your BESIII membership is linked to your SSO account, sign in at [login.ihep.ac.cn](https://login.ihep.ac.cn) and go to "Profile" → "Group information". The field "Collaboration" should contain BES3 with the "Status" _accept_ and an expiration date that has not yet passed, as shown in @fig-ihep-group-information.
+
+:::{#fig-ihep-group-information}
+![](../../appendices/images/remote-shift/ihep-group-information.png)
+
+Example of the IHEP SSO group information with a valid BESIII membership.
+:::
+
+The membership expires after some time. If it has expired, ask your group leader to renew your entry in the member database.
+
+## 3. IHEP computing account
+
+To log in to the IHEP server ([`lxlogin`](./server.qmd)), where you run BOSS, you need an IHEP computing account in addition to the SSO account. Once you have an SSO account, [apply for a computing account](https://docbes3.ihep.ac.cn/~offlinesoftware/index.php/Lxslc_account_application).
+
+:::{.callout-warning}
+The user name of the computing account is different from your SSO account name, which is your email address. Both are listed on the [IHEP Account Management](https://newlogin.ihep.ac.cn/admin/home) page: the computing account under "IHEP AFS Account" and the SSO account under "IHEP ACCOUNT".
+:::
+
+With the computing account, you can continue with [accessing the IHEP server](server.qmd).
