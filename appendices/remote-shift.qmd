@@ -454,5 +454,5 @@ For additional information about BESIII remote shifts, see:
 - [BESIII web page](http://bes3.ihep.ac.cn)
 
 :::{.callout-note title="Feedback welcome!"}
-If information about BESIII shifts, particularly remote shifts, is missing or outdated, please improve this guide with the [_Edit this page_](https://github.com/redeboer/bossdoc/edit/main/appendices/remote-shift.qmd) link or describe the problem with the [_Report an issue_](https://github.com/redeboer/bossdoc/issues/new) link.
+If information about BESIII shifts, particularly remote shifts, is missing or outdated, please improve this guide with the [_Edit this page_](https://github.com/RUB-EP1/BOSS-documentation/edit/main/appendices/remote-shift.qmd) link or describe the problem with the [_Report an issue_](https://github.com/RUB-EP1/BOSS-documentation/issues/new) link.
 :::

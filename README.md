@@ -2,11 +2,9 @@
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
 [![Documentation build status](https://readthedocs.org/projects/bes3/badge)](https://bes3.readthedocs.io)
-[![Open in Visual Studio Code](https://img.shields.io/badge/vscode-open-blue?logo=visualstudiocode)](https://vscode.dev/github/redeboer/bossdoc)
-[![CI](https://github.com/redeboer/bossdoc/actions/workflows/ci.yml/badge.svg)](https://github.com/redeboer/bossdoc/actions/workflows/ci.yml)
-[![pre-commit](https://results.pre-commit.ci/badge/github/redeboer/bossdoc/main.svg)](https://results.pre-commit.ci/latest/github/redeboer/bossdoc/main)
-[![Spelling checked](https://img.shields.io/badge/cspell-checked-brightgreen.svg)](https://github.com/streetsidesoftware/cspell/tree/main/packages/cspell)
-[![code style: prettier](https://img.shields.io/badge/code_style-prettier-ff69b4.svg?style=flat-square)](https://github.com/prettier/prettier)
+[![Open in Visual Studio Code](https://img.shields.io/badge/vscode-open-blue?logo=visualstudiocode)](https://vscode.dev/github/RUB-EP1/BOSS-documentation)
+[![CI](https://github.com/RUB-EP1/BOSS-documentation/actions/workflows/ci.yml/badge.svg)](https://github.com/RUB-EP1/BOSS-documentation/actions/workflows/ci.yml)
+[![pre-commit](https://results.pre-commit.ci/badge/github/RUB-EP1/BOSS-documentation/main.svg)](https://results.pre-commit.ci/latest/github/RUB-EP1/BOSS-documentation/main)
 [![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json)](https://github.com/astral-sh/uv)
 
 This repository contains the source code for the [bes3.rtfd.io](https://bes3.readthedocs.io) pages.
@@ -16,8 +14,8 @@ This repository contains the source code for the [bes3.rtfd.io](https://bes3.rea
 To contribute to the project, you need to install the package in a virtual environment. This can be done best with [`uv`](https://docs.astral.sh/uv) (see installation instructions [here](https://docs.astral.sh/uv/getting-started/installation)). For this, you first need to get the source code with [Git](https://git-scm.com):
 
 ```bash
-git clone https://github.com/redeboer/bossdoc
-cd bossdoc
+git clone https://github.com/RUB-EP1/BOSS-documentation
+cd BOSS-documentation
 ```
 
 Now it's simply a matter of creating and activating the [virtual environment](https://docs.astral.sh/uv/pip/environments) with [`uv sync`](https://docs.astral.sh/uv/reference/cli/#uv-sync). The dependencies for the project are 'pinned' in each commit through the [`uv.lock` file](https://docs.astral.sh/uv/concepts/projects/layout/#the-lockfile).

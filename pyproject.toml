@@ -19,10 +19,10 @@ file = "README.md"
 content-type = "text/markdown"
 
 [project.urls]
-Changelog = "https://github.com/redeboer/bossdoc/releases"
+Changelog = "https://github.com/RUB-EP1/BOSS-documentation/releases"
 Documentation = "https://bes3.rtfd.io"
-Issues = "https://github.com/redeboer/bossdoc/issues"
-Source = "https://github.com/redeboer/bossdoc"
+Issues = "https://github.com/RUB-EP1/BOSS-documentation/issues"
+Source = "https://github.com/RUB-EP1/BOSS-documentation"
 
 [dependency-groups]
 dev = [
@@ -57,8 +57,8 @@ exclude = [
     '^https[:]//dayabay\.bnl\.gov/dox/GaudiKernel/html/',  # Legacy documentation has an untrusted TLS certificate
     '^https[:]//dev\.mysql\.com/doc/refman/8\.0/en/$',  # Rejects automated requests with 403
     '^https[:]//docbes3\.ihep\.ac\.cn/(~|cgi-bin/DocDB/|viewvc/)',  # Requires IHEP single sign-on
-    '^https[:]//github\.com/redeboer/bossdoc/edit/main/appendices/remote-shift\.qmd$',  # Requires authentication
-    '^https[:]//github\.com/redeboer/bossdoc/issues/new$',  # Requires authentication
+    '^https[:]//github\.com/RUB-EP1/BOSS-documentation/edit/main/appendices/remote-shift\.qmd$',  # Requires authentication
+    '^https[:]//github\.com/RUB-EP1/BOSS-documentation/issues/new$',  # Requires authentication
     '^https[:]//github\.com/signup$',  # Rejects automated requests with 403
     '^https[:]//gitlab\.ep1\.rub\.de/Bes3/Yapp$',  # Requires authentication
     '^https[:]//hnbes3\.ihep\.ac\.cn//HyperNews/get/software\.html$',  # Requires IHEP single sign-on
@@ -142,5 +142,5 @@ key-empty = "off"
 
 [[tool.tombi.schemas]]
 root = "tool.compwa.policy"
-path = "https://raw.githubusercontent.com/ComPWA/policy/0.10.7/compwa-policy.schema.json"
+path = "https://raw.githubusercontent.com/ComPWA/policy/0.10.10/compwa-policy.schema.json"
 include = ["pyproject.toml"]
