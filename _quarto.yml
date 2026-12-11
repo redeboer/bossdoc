@@ -25,7 +25,7 @@ project:
 website:
   favicon: favicon.ico
   navbar:
-    logo: https://github.com/redeboer/bossdoc/assets/29308176/71ae5632-3aa9-4756-b4bb-8af397c62951
+    logo: https://github.com/RUB-EP1/bossdoc/assets/29308176/71ae5632-3aa9-4756-b4bb-8af397c62951
     left:
       - text: Tutorials
         href: tutorials/index.qmd
@@ -40,14 +40,14 @@ website:
         href: references.qmd
         icon: book
     tools:
-      - href: https://github.com/redeboer/bossdoc
+      - href: https://github.com/RUB-EP1/bossdoc
         icon: github
   page-navigation: true
   repo-actions:
     - edit
     - issue
     - source
-  repo-url: https://github.com/redeboer/bossdoc
+  repo-url: https://github.com/RUB-EP1/bossdoc
   sidebar:
     - id: index
       contents:
